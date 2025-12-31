@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applications - C Language Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="particles-canvas"></canvas>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo"><i class="fas fa-cube"></i> C Language Hub</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Overview</a></li>
+                <li><a href="applications.html" class="active">Features</a></li>
+                <li><a href="examples.html">Examples</a></li>
+                <li><a href="tutorials.html">Resources</a></li>
+                <li><a href="practice.html">Practice</a></li>
+                <li><a href="get-started.html" class="btn-primary">Get Started</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">C Language in Action</h2>
+            <h3 class="subtitle">Real-World Applications</h3>
+            <p class="section-desc">C is a versatile language used in various fields. Explore its applications in operating systems, embedded systems, and game development.</p>
+
+            <div class="application-item">
+                <div class="content">
+                    <h3>Operating Systems</h3>
+                    <h4>Core of Modern Operating Systems</h4>
+                    <p>C is the backbone of many operating systems, including Unix-based systems, providing efficiency and control over hardware.</p>
+                </div>
+                <div class="image-wrapper">
+                    <img src="images/os.jpg" alt="Operating Systems Development">
+                </div>
+            </div>
+
+            <div class="application-item">
+                <div class="content">
+                    <h3>Embedded Systems</h3>
+                    <h4>Driving Embedded Innovation</h4>
+                    <p>From microcontrollers in appliances to complex systems in vehicles, C's performance makes it ideal for embedded applications.</p>
+                </div>
+                <div class="image-wrapper">
+                    <img src="images/embedded.jpg" alt="Embedded Systems Circuit Board">
+                </div>
+            </div>
+
+            <div class="application-item">
+                <div class="content">
+                    <h3>Game Development</h3>
+                    <h4>Powering Interactive Worlds</h4>
+                    <p>C is widely used in game development for its speed and ability to manage resources effectively, creating immersive gaming experiences.</p>
+                </div>
+                <div class="image-wrapper">
+                    <img src="images/gamedev.jpg" alt="Game Development Code">
+                </div>
+            </div>
+
+            <div class="application-item">
+                <div class="content">
+                    <h3>Database Systems</h3>
+                    <h4>Managing the World's Data</h4>
+                    <p>Major databases like MySQL and PostgreSQL are written in C. Its ability to handle low-level memory management ensures data integrity and speed.</p>
+                </div>
+                <div class="image-wrapper">
+                    <img src="images/database.jpg" alt="Database Server Visualization">
+                </div>
+            </div>
+
+            <div class="application-item">
+                <div class="content">
+                    <h3>Compilers & Interpreters</h3>
+                    <h4>The Foundation of Other Languages</h4>
+                    <p>Many modern languages like Python, PHP, and Perl are implemented in C. Learning C gives you insight into how these languages work under the hood.</p>
+                </div>
+                <div class="image-wrapper">
+                    <img src="images/compiler.jpg" alt="Compiler Code">
+                </div>
+            </div>
+
+            <div class="application-item">
+                <div class="content">
+                    <h3>Internet of Things (IoT)</h3>
+                    <h4>Connecting Smart Devices</h4>
+                    <p>C is the dominant language for IoT devices due to its small footprint and efficiency. It powers everything from smart thermostats to industrial sensors.</p>
+                </div>
+                <div class="image-wrapper">
+                    <img src="images/iot.jpg" alt="IoT Devices">
+                </div>
+            </div>
+
+            <!-- New Section: Why Top Tech Uses C -->
+            <div class="industry-section">
+                <h2 class="section-title">Industry Standard</h2>
+                <h3 class="subtitle">Who Uses C?</h3>
+                <p class="section-desc">C is trusted by the world's leading technology companies for their most critical systems.</p>
+                
+                <div class="company-grid">
+                    <div class="company-card">
+                        <i class="fab fa-google"></i>
+                        <h4>Google</h4>
+                        <p>Chromium & Android Kernel</p>
+                    </div>
+                    <div class="company-card">
+                        <i class="fab fa-microsoft"></i>
+                        <h4>Microsoft</h4>
+                        <p>Windows Kernel</p>
+                    </div>
+                    <div class="company-card">
+                        <i class="fab fa-apple"></i>
+                        <h4>Apple</h4>
+                        <p>OS X & iOS Core</p>
+                    </div>
+                    <div class="company-card">
+                        <i class="fab fa-linux"></i>
+                        <h4>Linux</h4>
+                        <p>The entire Kernel</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 NTUB. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <style>
+        .application-item {
+            display: flex;
+            align-items: center;
+            gap: 4rem;
+            margin-bottom: 6rem;
+            padding: 3rem;
+            border-radius: 20px;
+            background: rgba(22, 27, 34, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .application-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(120deg, rgba(255,255,255,0.02) 0%, transparent 100%);
+            opacity: 0;
+            transition: opacity 0.5s;
+        }
+
+        .application-item:hover {
+            transform: translateY(-5px);
+            border-color: rgba(31, 111, 235, 0.3);
+            box-shadow: 0 15px 45px rgba(31, 111, 235, 0.15);
+        }
+
+        .application-item:hover::before {
+            opacity: 1;
+        }
+        
+        .application-item:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .application-item .content {
+            flex: 1;
+            z-index: 1;
+        }
+
+        .application-item h3 {
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .application-item h3::before {
+            content: '';
+            display: block;
+            width: 30px;
+            height: 2px;
+            background: var(--accent-color);
+        }
+
+        .application-item h4 {
+            color: #fff;
+            font-size: 2.2rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            background: linear-gradient(to right, #fff, #a2d2ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .application-item p {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 0;
+        }
+
+        .image-wrapper {
+            flex: 1.2;
+            height: 320px;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .image-wrapper::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(13, 17, 23, 0.6), transparent);
+            pointer-events: none;
+        }
+
+        .image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        .application-item:hover .image-wrapper img {
+            transform: scale(1.1);
+        }
+
+        @media (max-width: 992px) {
+            .application-item {
+                gap: 2rem;
+                padding: 2rem;
+            }
+            .application-item h4 {
+                font-size: 1.8rem;
+            }
+            .image-wrapper {
+                height: 250px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .application-item, .application-item:nth-child(even) {
+                flex-direction: column;
+                text-align: left;
+                gap: 2rem;
+            }
+            .application-item h3::before {
+                display: none;
+            }
+            .image-wrapper {
+                width: 100%;
+                height: 220px;
+            }
+        }
+
+        /* Industry Section Styles */
+        .industry-section {
+            margin-top: 8rem;
+            text-align: center;
+        }
+
+        .company-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        .company-card {
+            background: rgba(22, 27, 34, 0.6);
+            backdrop-filter: blur(10px);
+            padding: 2.5rem 2rem;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .company-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent-color);
+            box-shadow: 0 10px 30px rgba(31, 111, 235, 0.2);
+            background: rgba(31, 111, 235, 0.1);
+        }
+
+        .company-card i {
+            font-size: 3rem;
+            color: #fff;
+            margin-bottom: 0.5rem;
+            transition: color 0.3s;
+        }
+
+        .company-card:hover i {
+            color: var(--accent-color);
+        }
+
+        .company-card h4 {
+            color: #fff;
+            font-size: 1.2rem;
+            margin: 0;
+        }
+
+        .company-card p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin: 0;
+        }
+    </style>
+</body>
+</html>

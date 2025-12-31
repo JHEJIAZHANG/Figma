@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C Programming Guide - C Language Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="particles-canvas"></canvas>
+    
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo"><i class="fas fa-cube"></i> C Language Hub</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Overview</a></li>
+                <li><a href="applications.html">Features</a></li>
+                <li><a href="examples.html">Examples</a></li>
+                <li><a href="tutorials.html" class="active">Resources</a></li>
+                <li><a href="practice.html">Practice</a></li>
+                <li><a href="get-started.html" class="btn-primary">Get Started</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="doc-container container">
+        <aside class="doc-sidebar">
+            <div class="sidebar-inner">
+                <h3>Table of Contents</h3>
+                <ul class="toc-links">
+                    <li><a href="#intro" class="active">1. Introduction</a></li>
+                    <li><a href="#variables">2. Variables & Types</a></li>
+                    <li><a href="#operators">3. Operators</a></li>
+                    <li><a href="#control-flow">4. Control Flow</a></li>
+                    <li><a href="#loops">5. Loops</a></li>
+                    <li><a href="#arrays">6. Arrays</a></li>
+                    <li><a href="#functions">7. Functions</a></li>
+                    <li><a href="#pointers">8. Pointers</a></li>
+                    <li><a href="#structures">9. Structures</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <main class="doc-content">
+            <header class="doc-header">
+                <h1>Complete C Programming Guide</h1>
+                <p>From basic syntax to complex data structures, master the C language step by step.</p>
+            </header>
+
+            <section id="intro" class="doc-section">
+                <h2>1. Introduction</h2>
+                <p>Every C program starts with a specific structure. Understanding this foundation is key to writing correct code.</p>
+                <div class="code-block">
+#include &lt;stdio.h&gt;  // Preprocessor command
+
+// Main function - Entry point
+int main() {
+    printf("Hello, World!"); // Statement
+    return 0; // Return value
+}
+</div>
+                <div class="syntax-breakdown">
+                    <h3>Syntax Breakdown</h3>
+                    <ul>
+                        <li><code>#include &lt;stdio.h&gt;</code>: Tells the compiler to include the Standard Input Output library, which contains the <code>printf</code> function.</li>
+                        <li><code>int main()</code>: The entry point of every C program. Execution begins here.</li>
+                        <li><code>printf(...)</code>: A function used to output text to the screen.</li>
+                        <li><code>return 0;</code>: Ends the main function. Returning 0 usually means the program ran successfully.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="variables" class="doc-section">
+                <h2>2. Variables & Data Types</h2>
+                <p>Variables are containers for storing data values. In C, you must declare the type of a variable before using it.</p>
+                <div class="code-block">
+#include &lt;stdio.h&gt;
+
+int main() {
+    int age = 25;           // Integer
+    float height = 5.9;     // Floating point number
+    char grade = 'A';       // Single character
+
+    printf("Age: %d\n", age);
+    printf("Height: %.1f\n", height);
+    printf("Grade: %c\n", grade);
+
+    return 0;
+}
+</div>
+                <div class="syntax-breakdown">
+                    <h3>Syntax Breakdown</h3>
+                    <ul>
+                        <li><code>int age = 25;</code>: Declares an integer variable named <code>age</code> and assigns it the value 25.</li>
+                        <li><code>float height = 5.9;</code>: Declares a floating-point variable for decimal numbers.</li>
+                        <li><code>char grade = 'A';</code>: Declares a character variable. Note that characters are enclosed in single quotes <code>' '</code>.</li>
+                        <li><code>%d, %f, %c</code>: Format specifiers used in <code>printf</code> to represent int, float, and char respectively.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="operators" class="doc-section">
+                <h2>3. Operators</h2>
+                <p>Operators perform operations on variables and values. Common types include Arithmetic, Relational, and Logical operators.</p>
+                <div class="code-block">
+#include &lt;stdio.h&gt;
+
+int main() {
+    int a = 10, b = 5;
+    
+    // Arithmetic
+    int sum = a + b;  // 15
+    int diff = a - b; // 5
+    
+    // Relational (Comparison)
+    int isEqual = (a == b); // 0 (False)
+    int isGreater = (a > b); // 1 (True)
+    
+    printf("Sum: %d\n", sum);
+    printf("Is Equal: %d\n", isEqual);
+    
+    return 0;
+}
+</div>
+                <div class="syntax-breakdown">
+                    <h3>Syntax Breakdown</h3>
+                    <ul>
+                        <li><code>+</code>, <code>-</code>: Basic arithmetic operators for addition and subtraction.</li>
+                        <li><code>==</code>: Checks if two values are equal. Returns 1 for true, 0 for false.</li>
+                        <li><code>></code>: Checks if the left value is greater than the right value.</li>
+                        <li><code>=</code>: Assignment operator. Assigns the value on the right to the variable on the left.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="control-flow" class="doc-section">
+                <h2>4. Control Flow</h2>
+                <p>Control flow statements allow your program to make decisions and execute different code blocks based on conditions.</p>
+                
+                <h3>If...Else Statement</h3>
+                <div class="code-block">
+#include &lt;stdio.h&gt;
+
+int main() {
+    int number = 10;
+
+    if (number > 0) {
+        printf("The number is positive.");
+    } else {
+        printf("The number is non-positive.");
+    }
+    return 0;
+}
+</div>
+                <div class="syntax-breakdown">
+                    <h3>Syntax Breakdown</h3>
+                    <ul>
+                        <li><code>if (condition)</code>: Checks if the condition (e.g., <code>number > 0</code>) is true.</li>
+                        <li><code>{ ... }</code>: The block of code to execute if the condition is true.</li>
+                        <li><code>else</code>: Specifies the block of code to execute if the condition is false.</li>
+                    </ul>
+                </div>
+
+                <h3>Switch Statement</h3>
+                <div class="code-block">
+#include &lt;stdio.h&gt;
+
+int main() {
+    int day = 3;
+    switch (day) {
+        case 1: 
+            printf("Monday"); 
+            break;
+        case 2: 
+            printf("Tuesday"); 
+            break;
+        case 3: 
+            printf("Wednesday"); 
+            break;
+        default: 
+            printf("Other day");
+    }
+    return 0;
+}
+</div>
+                <div class="syntax-breakdown">
+                    <h3>Syntax Breakdown</h3>
+                    <ul>
+                        <li><code>switch(expression)</code>: Selects one of many code blocks to be executed.</li>
+                        <li><code>case x:</code>: The code to execute if the expression matches <code>x</code>.</li>
+                        <li><code>break;</code>: Breaks out of the switch block. Without it, execution "falls through" to the next case.</li>
+                        <li><code>default:</code>: The code to execute if no case matches.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="loops" class="doc-section">
+                <h2>5. Loops</h2>
+                <p>Loops allow you to execute a block of code repeatedly until a specified condition is met.</p>
+
+                <h3>For Loop</h3>
+                <p>Used when you know exactly how many times you want to loop.</p>
+                <div class="code-block">
+#include &lt;stdio.h&gt;
+
+int main() {
+    for (int i = 0; i < 5; i++) {
+        printf("Iteration %d\n", i);
+    }
+    return 0;
+}
+</div>
+                <div class="syntax-breakdown">
+                    <h3>Syntax Breakdown</h3>
+                    <ul>
+                        <li><code>int i = 0</code>: Initialization. Sets the starting point.</li>
+                        <li><code>i < 5</code>: Condition. The loop runs as long as this is true.</li>
+                        <li><code>i++</code>: Increment. Increases the value of <code>i</code> by 1 after each iteration.</li>
+                    </ul>
+                </div>
+
+                <h3>While Loop</h3>
+                <p>Used when you want to loop as long as a condition is true.</p>
+                <div class="code-block">
+#include &lt;stdio.h&gt;
+
+int main() {
+    int i = 0;
+    while (i < 5) {
+        printf("Count: %d\n", i);
+        i++;
+    }
+    return 0;
+}
+</div>
+            </section>
+
+            <section id="arrays" class="doc-section">
+                <h2>6. Arrays</h2>
+                <p>Arrays are used to store multiple values of the same type in a single variable, instead of declaring separate variables for each value.</p>
+                <div class="code-block">
+#include &lt;stdio.h&gt;
+
+int main() {
+    int numbers[5] = {10, 20, 30, 40, 50};
+
+    // Access the first element (index 0)
+    printf("First element: %d\n", numbers[0]);
+
+    // Modify the second element (index 1)
+    numbers[1] = 25;
+    printf("Modified second element: %d\n", numbers[1]);
+
+    return 0;
+}
+</div>
+                <div class="syntax-breakdown">
+                    <h3>Syntax Breakdown</h3>
+                    <ul>
+                        <li><code>int numbers[5]</code>: Declares an array of integers that can hold 5 values.</li>
+                        <li><code>{10, 20...}</code>: Initializes the array with values.</li>
+                        <li><code>numbers[0]</code>: Accesses the element at index 0. Array indices start at 0.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="functions" class="doc-section">
+                <h2>7. Functions</h2>
+                <p>A function is a block of code that performs a specific task. Functions make code reusable and easier to manage.</p>
+                <div class="code-block">
+#include &lt;stdio.h&gt;
+
+// Function Declaration
+// Returns an int, takes two int parameters
+int add(int a, int b) {
+    return a + b;
+}
+
+int main() {
+    // Calling the function
+    int result = add(5, 3);
+    printf("Result: %d", result);
+    return 0;
+}
+</div>
+                <div class="syntax-breakdown">
+                    <h3>Syntax Breakdown</h3>
+                    <ul>
+                        <li><code>int add(int a, int b)</code>: Defines a function named <code>add</code> that returns an integer and takes two integer inputs.</li>
+                        <li><code>return a + b;</code>: Sends the result back to where the function was called.</li>
+                        <li><code>add(5, 3)</code>: Calls the function with arguments 5 and 3.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="pointers" class="doc-section">
+                <h2>8. Pointers</h2>
+                <p>Pointers are variables that store the memory address of another variable. They are powerful tools for memory management and efficient coding.</p>
+                <div class="code-block">
+#include &lt;stdio.h&gt;
+
+int main() {
+    int myNum = 43;
+    int* ptr = &myNum; // 'ptr' stores the address of 'myNum'
+
+    printf("Value of myNum: %d\n", myNum);
+    printf("Address of myNum: %p\n", ptr);
+    printf("Value pointed to by ptr: %d\n", *ptr); // Dereferencing
+
+    return 0;
+}
+</div>
+                <div class="syntax-breakdown">
+                    <h3>Syntax Breakdown</h3>
+                    <ul>
+                        <li><code>int* ptr</code>: Declares a pointer variable named <code>ptr</code> that stores the address of an integer.</li>
+                        <li><code>&myNum</code>: The "Address-of" operator. It gets the memory address of <code>myNum</code>.</li>
+                        <li><code>*ptr</code>: The "Dereference" operator. It gets the value stored at the address <code>ptr</code> is pointing to (which is 43).</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="structures" class="doc-section">
+                <h2>9. Structures (struct)</h2>
+                <p>Structures (structs) allow you to group variables of different types under a single name.</p>
+                <div class="code-block">
+#include &lt;stdio.h&gt;
+
+// Define a structure named 'Person'
+struct Person {
+    int age;
+    float salary;
+};
+
+int main() {
+    struct Person person1;
+    
+    // Assign values to members using dot syntax
+    person1.age = 30;
+    person1.salary = 55000.50;
+
+    printf("Age: %d\n", person1.age);
+    printf("Salary: %.2f\n", person1.salary);
+
+    return 0;
+}
+</div>
+                <div class="syntax-breakdown">
+                    <h3>Syntax Breakdown</h3>
+                    <ul>
+                        <li><code>struct Person { ... };</code>: Defines a new data type named <code>Person</code> that contains an <code>int</code> and a <code>float</code>.</li>
+                        <li><code>struct Person person1;</code>: Creates a variable <code>person1</code> of type <code>struct Person</code>.</li>
+                        <li><code>person1.age</code>: Accesses the <code>age</code> member of <code>person1</code> using the dot (<code>.</code>) operator.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="strings" class="doc-section">
+                <h2>10. Strings</h2>
+                <p>In C, strings are not a distinct data type but are implemented as one-dimensional arrays of characters terminated by a null character <code>'\0'</code>.</p>
+                <div class="code-block">
+#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main() {
+    char greeting[] = "Hello";
+    
+    printf("String: %s\n", greeting);
+    printf("Length: %lu\n", strlen(greeting));
+    
+    return 0;
+}
+</div>
+                <div class="syntax-breakdown">
+                    <h3>Syntax Breakdown</h3>
+                    <ul>
+                        <li><code>char greeting[] = "Hello";</code>: Declares a character array and initializes it with "Hello". The compiler automatically adds <code>'\0'</code> at the end.</li>
+                        <li><code>%s</code>: Format specifier for printing strings.</li>
+                        <li><code>strlen()</code>: A function from <code>&lt;string.h&gt;</code> that returns the length of the string (excluding the null terminator).</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="file-handling" class="doc-section">
+                <h2>11. File Handling</h2>
+                <p>C provides functions to create, open, read, and write files. This is essential for persistent data storage.</p>
+                <div class="code-block">
+#include &lt;stdio.h&gt;
+
+int main() {
+    FILE *fptr;
+
+    // Create a file
+    fptr = fopen("filename.txt", "w");
+    fprintf(fptr, "Some text");
+    fclose(fptr);
+    
+    return 0;
+}
+</div>
+                <div class="syntax-breakdown">
+                    <h3>Syntax Breakdown</h3>
+                    <ul>
+                        <li><code>FILE *fptr;</code>: Declares a pointer to a FILE type.</li>
+                        <li><code>fopen("filename.txt", "w")</code>: Opens a file for writing ("w"). If it doesn't exist, it creates it.</li>
+                        <li><code>fprintf(fptr, ...)</code>: Writes formatted output to the file stream.</li>
+                        <li><code>fclose(fptr);</code>: Closes the file, ensuring all data is saved and resources are released.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="memory" class="doc-section">
+                <h2>12. Memory Management</h2>
+                <p>Dynamic memory allocation allows you to allocate memory at runtime using <code>malloc()</code> and release it using <code>free()</code>.</p>
+                <div class="code-block">
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+int main() {
+    int *ptr;
+    
+    // Allocate memory for one integer
+    ptr = (int*) malloc(sizeof(int));
+    
+    if (ptr != NULL) {
+        *ptr = 100;
+        printf("Value: %d\n", *ptr);
+        
+        // Free the memory
+        free(ptr);
+    }
+    
+    return 0;
+}
+</div>
+                <div class="syntax-breakdown">
+                    <h3>Syntax Breakdown</h3>
+                    <ul>
+                        <li><code>malloc(sizeof(int))</code>: Allocates a block of memory of the specified size (in bytes).</li>
+                        <li><code>(int*)</code>: Casts the returned generic pointer to an integer pointer.</li>
+                        <li><code>free(ptr)</code>: Deallocates the memory previously allocated by <code>malloc</code>. Important to prevent memory leaks.</li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 NTUB. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Simple script to highlight active TOC link on scroll
+        window.addEventListener('scroll', () => {
+            let current = '';
+            const sections = document.querySelectorAll('.doc-section');
+            const navLi = document.querySelectorAll('.toc-links a');
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (scrollY >= sectionTop - 150) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLi.forEach(a => {
+                a.classList.remove('active');
+                if (a.getAttribute('href').includes(current)) {
+                    a.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

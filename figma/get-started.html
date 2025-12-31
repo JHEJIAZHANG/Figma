@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Started - C Language Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="particles-canvas"></canvas>
+    
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo"><i class="fas fa-cube"></i> C Language Hub</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Overview</a></li>
+                <li><a href="applications.html">Features</a></li>
+                <li><a href="examples.html">Examples</a></li>
+                <li><a href="tutorials.html">Resources</a></li>
+                <li><a href="practice.html">Practice</a></li>
+                <li><a href="get-started.html" class="active btn-primary">Get Started</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero small-hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Your Journey Starts Here</h1>
+                <p>Follow this roadmap to master C programming from setup to your first compilation.</p>
+            </div>
+        </div>
+    </header>
+
+    <section class="section timeline-section">
+        <div class="container">
+            <div class="timeline">
+                <!-- Step 1 -->
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="step-number">01</div>
+                        <h3>Choose Your Environment</h3>
+                        <p>Before you code, you need a place to write and run C. You can choose a local setup or an online compiler.</p>
+                        <div class="options-grid">
+                            <div class="option-card">
+                                <i class="fab fa-windows"></i>
+                                <span>VS Code + MinGW</span>
+                            </div>
+                            <div class="option-card">
+                                <i class="fab fa-apple"></i>
+                                <span>Xcode (macOS)</span>
+                            </div>
+                            <div class="option-card">
+                                <i class="fas fa-cloud"></i>
+                                <span>OnlineGDB</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="step-number">02</div>
+                        <h3>Install a Compiler</h3>
+                        <p>C is a compiled language. You need a compiler to turn your code into an executable program.</p>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check"></i> <strong>GCC:</strong> The standard for Linux/macOS.</li>
+                            <li><i class="fas fa-check"></i> <strong>Clang:</strong> A modern, fast compiler.</li>
+                            <li><i class="fas fa-check"></i> <strong>MSVC:</strong> For Windows users via Visual Studio.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="step-number">03</div>
+                        <h3>Write Your First Code</h3>
+                        <p>Create a file named <code>main.c</code> and paste the classic "Hello World" code.</p>
+                        <div class="code-preview">
+#include &lt;stdio.h&gt;
+
+int main() {
+    printf("Hello, World!\\n");
+    return 0;
+}
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="step-number">04</div>
+                        <h3>Compile & Run</h3>
+                        <p>Open your terminal and execute the magic commands.</p>
+                        <div class="terminal-mock">
+                            <div class="terminal-line"><span class="prompt">$</span> gcc main.c -o hello</div>
+                            <div class="terminal-line"><span class="prompt">$</span> ./hello</div>
+                            <div class="terminal-line output">Hello, World!</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="timeline-item center">
+                    <div class="timeline-content final-step">
+                        <div class="icon-box">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>You're Ready!</h3>
+                        <p>You have successfully set up your environment. Now dive into our tutorials to learn the syntax.</p>
+                        <a href="tutorials.html" class="btn-primary glow-btn">Start Learning Syntax</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 NTUB. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

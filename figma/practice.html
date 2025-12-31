@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Arena - C Language Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="particles-canvas"></canvas>
+    
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo"><i class="fas fa-cube"></i> C Language Hub</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Overview</a></li>
+                <li><a href="applications.html">Features</a></li>
+                <li><a href="examples.html">Examples</a></li>
+                <li><a href="tutorials.html">Resources</a></li>
+                <li><a href="practice.html" class="active">Practice</a></li>
+                <li><a href="get-started.html" class="btn-primary">Get Started</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="practice-container">
+        <!-- Sidebar: Challenge List -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h3><i class="fas fa-code-branch"></i> Challenges</h3>
+            </div>
+            <div class="challenge-list">
+                <div class="challenge-item active" data-id="sum">
+                    <span class="difficulty easy">Easy</span>
+                    <h4>Sum of Two Numbers</h4>
+                </div>
+                <div class="challenge-item" data-id="factorial">
+                    <span class="difficulty medium">Medium</span>
+                    <h4>Factorial Calculator</h4>
+                </div>
+                <div class="challenge-item" data-id="palindrome">
+                    <span class="difficulty medium">Medium</span>
+                    <h4>Palindrome Checker</h4>
+                </div>
+                <div class="challenge-item" data-id="reverse">
+                    <span class="difficulty hard">Hard</span>
+                    <h4>Reverse Array</h4>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content: Problem & Editor -->
+        <main class="workspace">
+            <!-- Problem Description -->
+            <div class="problem-pane">
+                <div class="problem-header">
+                    <h2 id="problem-title">Sum of Two Numbers</h2>
+                    <span class="difficulty-badge easy" id="problem-difficulty">Easy</span>
+                </div>
+                <div class="problem-description" id="problem-desc">
+                    <p>Write a C program that calculates the sum of two integers provided as input.</p>
+                    <p><strong>Input:</strong> Two integers, <code>a</code> and <code>b</code>.</p>
+                    <p><strong>Output:</strong> The sum of <code>a</code> and <code>b</code>.</p>
+                </div>
+                
+                <div class="test-cases-panel">
+                    <h3>Test Cases</h3>
+                    <ul class="test-cases-list" id="test-cases">
+                        <li class="test-case pending"><i class="fas fa-circle-notch"></i> Input: 5, 10 -> Expected: 15</li>
+                        <li class="test-case pending"><i class="fas fa-circle-notch"></i> Input: -3, 3 -> Expected: 0</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Code Editor -->
+            <div class="editor-pane">
+                <div class="editor-toolbar">
+                    <span class="filename">solution.c</span>
+                    <button class="btn-primary run-code-btn"><i class="fas fa-play"></i> Run Code</button>
+                </div>
+                <div class="code-area" contenteditable="true" id="code-editor">
+#include &lt;stdio.h&gt;
+
+int main() {
+    int a = 5;
+    int b = 10;
+    int sum = a + b;
+    
+    printf("%d", sum);
+    
+    return 0;
+}
+                </div>
+                <div class="console-output" id="console-output">
+                    <div class="console-header">Console Output</div>
+                    <div class="console-body">
+                        Waiting for execution...
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="success-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-icon"><i class="fas fa-check-circle"></i></div>
+            <h2>Challenge Solved!</h2>
+            <p>Great job! You've passed all test cases.</p>
+            <button class="btn-primary close-modal">Continue</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 NTUB. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Examples - C Language Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="particles-canvas"></canvas>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo"><i class="fas fa-cube"></i> C Language Hub</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Overview</a></li>
+                <li><a href="applications.html">Features</a></li>
+                <li><a href="examples.html" class="active">Examples</a></li>
+                <li><a href="tutorials.html">Resources</a></li>
+                <li><a href="practice.html">Practice</a></li>
+                <li><a href="get-started.html" class="btn-primary">Get Started</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Interactive C Code Examples</h2>
+            <p class="section-desc">Explore the power of C with these interactive examples. You can view, copy, and run the code snippets to see the output and understand how different functionalities work.</p>
+
+            <!-- Example 1 -->
+            <div class="example-block">
+                <h3 style="color: #fff; margin-bottom: 1rem;">Example 1: Hello, World!</h3>
+                <div class="editor-container" data-example-id="hello">
+                    <div class="editor-header">main.c</div>
+                    <div class="editor-body">#include &lt;stdio.h&gt;
+
+int main() {
+    printf("Hello, World!\\n");
+    return 0;
+}</div>
+                    <div class="editor-controls">
+                        <button class="btn-primary run-btn">Run</button>
+                        <button class="btn-secondary copy-btn">Copy</button>
+                    </div>
+                    <div class="editor-output"></div>
+                </div>
+            </div>
+
+            <!-- Example 2 -->
+            <div class="example-block">
+                <h3 style="color: #fff; margin-bottom: 1rem;">Example 2: Basic Arithmetic</h3>
+                <div class="editor-container" data-example-id="arithmetic">
+                    <div class="editor-header">main.c</div>
+                    <div class="editor-body">#include &lt;stdio.h&gt;
+
+int main() {
+    int a = 10;
+    int b = 5;
+    
+    printf("Sum: %d\\n", a + b);
+    printf("Difference: %d\\n", a - b);
+    printf("Product: %d\\n", a * b);
+    printf("Quotient: %d\\n", a / b);
+    
+    return 0;
+}</div>
+                    <div class="editor-controls">
+                        <button class="btn-primary run-btn">Run</button>
+                        <button class="btn-secondary copy-btn">Copy</button>
+                    </div>
+                    <div class="editor-output"></div>
+                </div>
+            </div>
+
+            <!-- Example 3 -->
+            <div class="example-block">
+                <h3 style="color: #fff; margin-bottom: 1rem;">Example 3: Conditional Statements</h3>
+                <div class="editor-container" data-example-id="conditional">
+                    <div class="editor-header">main.c</div>
+                    <div class="editor-body">#include &lt;stdio.h&gt;
+
+int main() {
+    int number = 10;
+
+    if (number > 0) {
+        printf("Number is positive.\\n");
+    } else {
+        printf("Number is non-positive.\\n");
+    }
+    
+    return 0;
+}</div>
+                    <div class="editor-controls">
+                        <button class="btn-primary run-btn">Run</button>
+                        <button class="btn-secondary copy-btn">Copy</button>
+                    </div>
+                    <div class="editor-output"></div>
+                </div>
+            </div>
+
+            <!-- Example 4 -->
+            <div class="example-block">
+                <h3 style="color: #fff; margin-bottom: 1rem;">Example 4: Loops (Factorial)</h3>
+                <div class="editor-container" data-example-id="factorial">
+                    <div class="editor-header">main.c</div>
+                    <div class="editor-body">#include &lt;stdio.h&gt;
+
+int main() {
+    int n = 5;
+    long long fact = 1;
+
+    for (int i = 1; i <= n; ++i) {
+        fact *= i;
+    }
+
+    printf("Factorial of %d = %lld\\n", n, fact);
+    return 0;
+}</div>
+                    <div class="editor-controls">
+                        <button class="btn-primary run-btn">Run</button>
+                        <button class="btn-secondary copy-btn">Copy</button>
+                    </div>
+                    <div class="editor-output"></div>
+                </div>
+            </div>
+
+            <!-- Example 5 -->
+            <div class="example-block">
+                <h3 style="color: #fff; margin-bottom: 1rem;">Example 5: Arrays (Find Maximum)</h3>
+                <div class="editor-container" data-example-id="array_max">
+                    <div class="editor-header">main.c</div>
+                    <div class="editor-body">#include &lt;stdio.h&gt;
+
+int main() {
+    int arr[] = {10, 324, 45, 90, 9808};
+    int n = sizeof(arr) / sizeof(arr[0]);
+    int max = arr[0];
+
+    for (int i = 1; i < n; i++) {
+        if (arr[i] > max)
+            max = arr[i];
+    }
+
+    printf("Largest element given array is %d\\n", max);
+    return 0;
+}</div>
+                    <div class="editor-controls">
+                        <button class="btn-primary run-btn">Run</button>
+                        <button class="btn-secondary copy-btn">Copy</button>
+                    </div>
+                    <div class="editor-output"></div>
+                </div>
+            </div>
+
+            <!-- Example 6 -->
+            <div class="example-block">
+                <h3 style="color: #fff; margin-bottom: 1rem;">Example 6: String Handling (Reverse)</h3>
+                <div class="editor-container" data-example-id="string_reverse">
+                    <div class="editor-header">main.c</div>
+                    <div class="editor-body">#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main() {
+    char str[] = "Hello C";
+    printf("Original String: %s\\n", str);
+
+    int len = strlen(str);
+    printf("Reversed String: ");
+    
+    for(int i = len - 1; i >= 0; i--) {
+        printf("%c", str[i]);
+    }
+    printf("\\n");
+    
+    return 0;
+}</div>
+                    <div class="editor-controls">
+                        <button class="btn-primary run-btn">Run</button>
+                        <button class="btn-secondary copy-btn">Copy</button>
+                    </div>
+                    <div class="editor-output"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 NTUB. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <style>
+        .example-block {
+            margin-bottom: 3rem;
+        }
+    </style>
+</body>
+</html>
